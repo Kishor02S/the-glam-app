@@ -1,48 +1,61 @@
 .booking-section {
-  padding: 60px 0;
-  background: #fff5f9;
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--soft-pink) 0%, #FFFFFF 100%);
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
 }
 
-/* Banner */
-.booking-banner {
-  background: #f3a6c8;
+.booking-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.booking-card {
+  background: white;
   padding: 50px;
-  text-align: center;
   border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid white;
+}
+
+/* HEADER */
+.booking-title {
+  font-family: var(--font-heading);
+  color: var(--primary-pink);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.booking-subtitle {
+  text-align: center;
+  color: var(--text-light);
   margin-bottom: 40px;
 }
 
-.booking-banner h1 {
-  color: white;
-  font-size: 42px;
-  font-weight: 600;
-}
-
-/* Card */
-.booking-card {
-  background: #ffffff;
-  padding: 40px;
-  border-radius: 20px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-}
-
-/* Inputs */
-.booking-card .form-control,
-.booking-card .form-select {
-  padding: 12px;
+/* FORM CONTROLS */
+.form-control,
+.form-select {
+  padding: 15px;
   border-radius: 10px;
-  border: 1px solid #ddd;
+  border: 1px solid #eee;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+  font-size: 1rem;
 }
 
-/* Button */
-.book-btn {
-  background: #d96c9f;
-  border: none;
-  padding: 12px 40px;
-  font-size: 18px;
-  border-radius: 30px;
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-pink);
+  box-shadow: 0 0 0 0.2rem rgba(255, 105, 180, 0.15);
+  background-color: white;
 }
 
-.book-btn:hover {
-  background: #c55a8a;
+.form-label {
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 8px;
 }

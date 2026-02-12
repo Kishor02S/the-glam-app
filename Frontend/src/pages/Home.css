@@ -1,116 +1,153 @@
 /* HERO SECTION */
 .hero-section {
-  background-color: #fff0f5;
-  padding: 60px 0;
+  background: linear-gradient(135deg, var(--soft-pink) 0%, #FFFFFF 100%);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
 }
 
-.hero-box {
-  background: white;
-  padding: 40px;
-  border-radius: 16px;
+.hero-content {
+  position: relative;
+  z-index: 2;
 }
 
 .hero-title {
-  color: #d63384;
-  font-weight: 1000;
-  font-size: 80px;
-  font-family: "Lucida Handwriting", cursive;
+  font-family: var(--font-heading);
+  color: var(--text-dark);
+  font-weight: 700;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-highlight {
+  color: var(--primary-pink);
+  position: relative;
+  display: inline-block;
 }
 
 .hero-tagline {
-  color: #555;
-  font-family: "Lucida Handwriting", cursive;
+  color: var(--text-light);
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 500px;
 }
 
-/* BUTTON */
-.pink-btn {
-  background-color: #d63384;
-  border: none;
-  border-radius: 25px;
-  padding: 8px 22px;
+/* HERO IMAGE */
+.hero-image-wrapper {
+  position: relative;
+  padding: 20px;
 }
 
-.pink-btn:hover {
-  background-color: #c2186a;
-}
-
-/* IMAGE CONTAINER */
-.image-placeholder {
-  background-color: #f3d6df;
-  height: 280px;
-  border-radius: 16px;
-  overflow: hidden;           
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* IMAGE FIT */
-.placeholder-img {
+.hero-img {
   width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 5px solid white;
+}
+
+.hero-decorative-circle {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100px;
+  height: 100px;
+  background-color: var(--light-pink);
+  border-radius: 50%;
+  opacity: 0.5;
+  z-index: -1;
+}
+
+/* FEATURES SECTION */
+.features-section {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.feature-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
   height: 100%;
-  object-fit: cover;         
+  border: 1px solid transparent;
 }
 
-/* SECTIONS */
-.section {
-  padding: 60px 0;
+.feature-card:hover {
+  background-color: var(--soft-pink);
+  transform: translateY(-5px);
+  border-color: var(--light-pink);
 }
 
-.section-title {
-  color: #d63384;
+.feature-icon {
+  font-size: 3rem;
+  color: var(--primary-pink);
+  margin-bottom: 20px;
+}
+
+.feature-title {
+  font-size: 1.25rem;
   font-weight: 600;
-}
-
-/* TEXT BLOCK */
-.text-lines {
-  color: #555;
-  line-height: 1.8;
-}
-
-/* TESTIMONIALS */
-.testimonial-box {
-  margin-top: 30px;
-  background-color: #f3d6df;
-  border-radius: 16px;
-  padding: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.testimonial-content {
-  flex: 1;
-  text-align: center;
-  color: #555;
-}
-
-.arrow {
-  font-size: 30px;
-  cursor: pointer;
-  padding: 0 20px;
-  color: #d63384;
-}
-/* TESTIMONIAL CAROUSEL */
-.testimonial-carousel {
-  margin-top: 30px;
-}
-
-.testimonial-slide {
-  background-color: #f3d6df;
-  border-radius: 16px;
-  padding: 50px 30px;
-  text-align: center;
-}
-
-.testimonial-text {
-  font-style: italic;
-  color: #555;
-  font-size: 16px;
   margin-bottom: 15px;
 }
 
-.testimonial-name {
-  color: #d63384;
+.feature-text {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* TESTIMONIALS */
+.testimonials-section {
+  padding: 80px 0;
+  background-color: var(--soft-pink);
+}
+
+.testimonial-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.testimonial-text {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--text-dark);
+  margin-bottom: 25px;
+}
+
+.testimonial-author {
   font-weight: 600;
+  color: var(--primary-pink);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* CTA SECTION */
+.cta-section {
+  padding: 80px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  color: white;
+}
+
+.cta-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.cta-text {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
 }

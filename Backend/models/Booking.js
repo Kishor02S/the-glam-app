@@ -2,10 +2,12 @@ import mongoose from "mongoose";
 
 const bookingSchema = new mongoose.Schema(
   {
-    name: String,
-    email: String,
-    date: String,
-    service: String
+    name: { type: String, required: true },
+    email: { type: String },
+    phone: { type: String, required: true },
+    service: { type: String, required: true },
+    date: { type: String, required: true },
+    note: { type: String }
   },
   { timestamps: true }
 );

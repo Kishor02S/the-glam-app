@@ -11,7 +11,9 @@ import About from './pages/About'
 import Services from './pages/Services'
 import Booking from './pages/Booking'
 import Contact from './pages/Contact'
+import AdminLogin from './pages/AdminLogin'
 import AdminDashboard from './pages/AdminDashboard'
+import ProtectedRoute from './Components/ProtectedRoute'
 
 function App() {
   return (
@@ -26,7 +28,15 @@ function App() {
         <Route path="/contact" element={<Contact />} />
 
         {/* Admin */}
-        <Route path="/admin" element={<AdminDashboard />} />
+        <Route path="/admin" element={<AdminLogin />} />
+        <Route
+          path="/admin/dashboard"
+          element={
+            <ProtectedRoute>
+              <AdminDashboard />
+            </ProtectedRoute>
+          }
+        />
       </Routes>
 
       <Footer />

@@ -1,57 +1,81 @@
 .admin-container {
-  max-width: 400px;
-  margin: 100px auto;
+  max-width: 1200px;
+  margin: 50px auto;
   padding: 30px;
-  background: #fff0f5;
+  background-color: var(--white);
   border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.admin-title {
+  font-family: var(--font-heading);
+  color: var(--primary-pink);
+  margin-bottom: 30px;
   text-align: center;
+  font-weight: 700;
 }
 
-.admin-container h2 {
-  margin-bottom: 20px;
+.table-responsive {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
 }
 
-.admin-container input {
+.table {
   width: 100%;
-  padding: 10px;
-  margin-bottom: 15px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+  margin-bottom: 0;
+  vertical-align: middle;
 }
 
-.admin-container button {
-  width: 100%;
-  padding: 10px;
-  background: #e75480;
+.table thead th {
+  background-color: var(--soft-pink);
+  color: var(--deep-pink);
+  font-weight: 600;
   border: none;
+  padding: 15px;
+}
+
+.table tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  color: var(--text-dark);
+}
+
+.btn-delete {
+  background-color: #ff4d4d;
   color: white;
-  border-radius: 6px;
-  cursor: pointer;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
 }
 
-.admin-dashboard {
-  padding: 40px;
+.btn-delete:hover {
+  background-color: #cc0000;
 }
 
-.admin-header {
+.empty-state {
+  text-align: center;
+  padding: 50px;
+  color: var(--text-light);
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+/* LOGIN PAGE */
+.admin-login-wrapper {
   display: flex;
-  justify-content: space-between;
-  margin-bottom: 20px;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  background-color: var(--soft-pink);
 }
 
-.admin-dashboard table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.admin-dashboard th,
-.admin-dashboard td {
-  padding: 12px;
-  border-bottom: 1px solid #ddd;
-  text-align: left;
-}
-
-.admin-dashboard th {
-  background-color: #ffe4ec;
+.admin-login-container {
+  max-width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }

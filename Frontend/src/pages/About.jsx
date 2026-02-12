@@ -1,72 +1,77 @@
 import React from 'react'
 import { Container, Row, Col } from 'react-bootstrap'
+import { FaBullseye, FaEye } from 'react-icons/fa'
 import './About.css'
 import Aboutus from './Aboutus.jpg'
+import Aboutimg from './Aboutimg.jpg'
 
 const About = () => {
   return (
-    <section className="about-section">
-      <Container>
+    <>
+      {/* HEADER SECTION */}
+      <section className="about-section">
+        <Container>
+          <div className="text-center mb-5">
+            <h2 className="section-title">Who We Are</h2>
+            <p className="text-muted">A legacy of beauty, care, and excellence</p>
+          </div>
 
-        {/* ABOUT US */}
-        <h2 className="section-title text-center">About Us</h2>
+          <Row className="align-items-center mb-5">
+            <Col md={6}>
+              <div className="about-image-wrapper mb-4 mb-md-0">
+                <img src={Aboutus} alt="The Glam Team" className="about-img" />
+              </div>
+            </Col>
+            <Col md={6}>
+              <h3 className="section-title text-start mb-3" style={{ fontSize: '2rem' }}>Our Journey</h3>
+              <p className="about-text">
+                The Glam App began as a dream in 2015 by <span className="about-highlight">Ms. Devaki Shetty</span>.
+                Starting as a humble home-based setup, her passion for beauty and commitment to quality quickly earned the trust of her clients.
+              </p>
+              <p className="about-text">
+                Over the years, we have grown into a fully established beauty parlour in Hubballi, offering a wide range of services
+                from traditional treatments to modern makeovers. We believe in enhancing your natural beauty while ensuring a
+                relaxing and hygienic experience.
+              </p>
+            </Col>
+          </Row>
 
-        <Row className="align-items-start mt-4">
-          {/* Text */}
-          <Col md={7}>
-            <p className="about-text">
-              Our client, Ms. Devaki Shetty, began her journey in the beauty
-              industry in 2015 with a small home-based parlour. Through
-              dedication and quality service, she gradually expanded her
-              business and later established a physical beauty parlour in
-              Hubballi.
-            </p>
-            <p className="about-text">
-              With a growing customer base and increasing competition, she is
-              now focused on strengthening her digital presence. The goal is to
-              provide customers with an easy way to explore services, understand
-              expertise, and conveniently request appointments online.
-            </p>
-          </Col>
+          {/* MISSION & VISION */}
+          <Row className="mt-5">
+            <Col md={6} className="mb-4">
+              <div className="mv-card">
+                <div className="mv-icon"><FaBullseye /></div>
+                <h3 className="mv-title">Our Mission</h3>
+                <p className="about-text">
+                  To provide top-tier beauty services that empower confidence. We are dedicated to using high-quality products,
+                  maintaining strict hygiene, and delivering personalized care to every client who walks through our doors.
+                </p>
+              </div>
+            </Col>
+            <Col md={6} className="mb-4">
+              <div className="mv-card">
+                <div className="mv-icon"><FaEye /></div>
+                <h3 className="mv-title">Our Vision</h3>
+                <p className="about-text">
+                  To be the most trusted beauty destination in the region, known for innovation and excellence.
+                  We strive to blend traditional artistry with modern techniques to create a holistic beauty experience.
+                </p>
+              </div>
+            </Col>
+          </Row>
 
-          {/* Images */}
-          <Col md={5}>
-            <div className="about-image-box large">
-              <img src={Aboutus} alt="About" />
-            </div>
-          </Col>
-        </Row>
+          {/* EXTRA IMAGE SECTION */}
+          <Row className="mt-5 justify-content-center">
+            <Col md={10}>
+              <div className="about-image-wrapper">
+                <img src={Aboutimg} alt="Salon Interior" className="about-img" style={{ maxHeight: '400px', objectFit: 'cover' }} />
+              </div>
+            </Col>
+          </Row>
 
-        <hr className="divider" />
-
-        {/* MISSION */}
-        <Row className="mt-4">
-          <Col>
-            <h3 className="sub-title">Mission</h3>
-            <p className="about-text">
-              Our mission is to provide high-quality beauty services in a
-              comfortable and welcoming environment. We aim to enhance every
-              client’s confidence by offering personalized care, professional
-              techniques, and consistent service excellence.
-            </p>
-          </Col>
-        </Row>
-
-        {/* VISION */}
-        <Row className="mt-4">
-          <Col>
-            <h3 className="sub-title">Vision</h3>
-            <p className="about-text">
-              Our vision is to become a trusted and well-recognized beauty
-              destination by combining traditional expertise with modern
-              practices. We strive to grow digitally while maintaining strong
-              relationships with our clients through quality and reliability.
-            </p>
-          </Col>
-        </Row>
-
-      </Container>
-    </section>
+        </Container>
+      </section>
+    </>
   )
 }
 

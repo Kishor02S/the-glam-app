@@ -10,7 +10,7 @@ const AdminDashboard = () => {
   }, [])
 
   const fetchBookings = () => {
-    fetch('http://localhost:5000/api/bookings')
+    fetch('/api/bookings')
       .then(res => res.json())
       .then(data => setBookings(data))
       .catch(err => console.error(err))
@@ -19,7 +19,7 @@ const AdminDashboard = () => {
   const deleteBooking = (id) => {
     if (!window.confirm("Are you sure you want to delete this booking?")) return;
 
-    fetch(`http://localhost:5000/api/bookings/${id}`, {
+    fetch(`/api/bookings/${id}`, {
       method: 'DELETE'
     })
       .then(res => res.json())

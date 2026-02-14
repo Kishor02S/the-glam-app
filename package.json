@@ -1,0 +1,19 @@
+{
+    "name": "theglamapp-root",
+    "version": "1.0.0",
+    "description": "Root package for The Glam App",
+    "scripts": {
+        "install-all": "npm install --prefix Backend && npm install --prefix Frontend",
+        "build": "npm install --prefix Backend && npm install --prefix Frontend && npm run build --prefix Frontend",
+        "start": "node Backend/server.js",
+        "dev": "concurrently \"npm run dev --prefix Backend\" \"npm start --prefix Frontend\""
+    },
+    "dependencies": {
+        "concurrently": "^8.2.2"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "author": "",
+    "license": "ISC"
+}

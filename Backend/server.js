@@ -30,14 +30,13 @@ mongoose
   .catch((err) => console.error(err));
 
 // Serve frontend (production)
-app.use(express.static(path.join(__dirname,"..", "Frontend", "build")));
-// Serve frontend static files
-app.use(express.static(path.join(__dirname,"..", "Frontend", "build")));
+// Serve frontend (production)
+app.use(express.static(path.join(__dirname, "../Frontend/build")));
 
 // SPA fallback (Express 5 compatible)
 app.use((req, res) => {
   res.sendFile(
-    path.resolve(__dirname,"..", "Frontend", "build", "index.html")
+    path.resolve(__dirname, "../Frontend/build", "index.html")
   );
 });
 
